@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hello there, I'm StephanieHicks1996
 
-<!--
-**StephanieHicks1996/StephanieHicks1996** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer science student · speaks Dutch
 
-Here are some ideas to get you started:
+I'm a computer science student. Weekend hacker. Writing from Pune India.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Spoken languages
+
+- Learning Turkish
+
+## About me
+
+- 💬 Ask me about APIs
+- 🔭 Currently building a small CLI tool
+- 📍 Based in Pune India
+- 🌱 Learning Portuguese and Greek
+
+## Interests
+
+- databases
+- testing
